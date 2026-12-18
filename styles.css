@@ -40,7 +40,7 @@ svg { flex: none; }
 .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--nav-fg); font-weight: 700; font-size: 15px; white-space: nowrap; }
 .brand:hover { text-decoration: none; color: var(--nav-fg); }
 .brand b { color: var(--accent); }
-.topnav .mark { width: 24px; height: 24px; stroke: var(--accent); stroke-width: 2.4; }
+.topnav .mark { width: 26px; height: 26px; flex: none; border-radius: 5px; object-fit: contain; }
 .crumb { color: var(--nav-muted); }
 .app { font-weight: 600; white-space: nowrap; }
 .app b { color: var(--accent); }

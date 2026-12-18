@@ -9,6 +9,7 @@ A searchable reference of kubectl commands for Amazon EKS, grouped into categori
 - **Search** with the box at the top (press `/`). `?q=logs` in the URL pre-fills it.
 - The **side menu** jumps to a category and highlights the one you're reading.
 - Light and dark mode follow your system, or use the moon button.
+- The top-left logo and the browser-tab icon are the official Amazon EKS service icon (`logo.svg`).
 
 EKS is standard Kubernetes, so these are plain `kubectl` commands. The only AWS CLI commands are for connecting (`aws eks update-kubeconfig`), access entries, add-ons and upgrades. No eksctl.
 
