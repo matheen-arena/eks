@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EKS kubectl Cheat Sheet ~ Abdul Matheen</title>
+  <meta name="description" content="Searchable kubectl cheat sheet for Amazon EKS: connect, nodes, pods, deployments, networking, storage, RBAC, troubleshooting and add-ons. Hover a command to see what it does." />
+  <meta name="theme-color" content="#0f141a" />
+  <meta property="og:title" content="EKS kubectl Cheat Sheet" />
+  <meta property="og:description" content="Searchable kubectl commands for Amazon EKS, with an explanation for every command." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f141a'/%3E%3Cpath d='M32 12 50 22v20L32 52 14 42V22z' fill='none' stroke='%23ff9900' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M14 22l18 10 18-10M32 32v20' fill='none' stroke='%23ff9900' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    try { const m = localStorage.getItem("visual-mode"); if (m === "light" || m === "dark") document.documentElement.dataset.theme = m; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <header class="topnav">
+    <a class="brand" href="https://matheenaiops.com" title="Back to matheenaiops.com">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 26 9.5v13L16 28 6 22.5v-13z" /><path d="M6 9.5 16 15l10-5.5M16 15v13" /></svg>
+      <span>matheen<b>.cloud</b></span>
+    </a>
+    <span class="crumb" aria-hidden="true">/</span>
+    <span class="app"><b>EKS</b> kubectl cheat sheet</span>
+    <div class="search" role="search">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" /><path d="m11 11 3.5 3.5" /></svg>
+      <input id="q" type="search" placeholder="Search commands, e.g. logs, drain, ingress" autocomplete="off" spellcheck="false" aria-label="Search commands" />
+      <kbd>/</kbd>
+    </div>
+    <button type="button" class="mode" id="mode" aria-label="Switch light or dark mode" title="Light / dark">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z" /></svg>
+    </button>
+  </header>
+
+  <div class="layout">
+    <nav class="side" id="side" aria-label="Categories">
+      <p class="side-title">Categories</p>
+      <ul id="cats"></ul>
+    </nav>
+
+    <main id="main">
+      <section class="hero">
+        <h1>EKS kubectl cheat sheet</h1>
+        <p class="sub">Every command you need for an Amazon EKS cluster. <b>Hover</b> (or tap) a command to see what it does, and click <b>Copy</b> to copy it. Replace <code class="ph">&lt;placeholders&gt;</code> with your own values.</p>
+        <p class="stats" id="stats"></p>
+      </section>
+      <div id="sections"></div>
+      <p class="empty" id="empty" hidden>No commands match <b id="empty-q"></b>. Try a shorter word, like <code>log</code> or <code>node</code>.</p>
+      <footer class="footer">
+        <span>© <span id="year"></span> Abdul Matheen · <a href="https://matheenaiops.com">matheenaiops.com</a></span>
+        <span>kubectl works the same on any Kubernetes cluster. The <code>aws eks</code> commands need the AWS CLI v2.</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Copied</div>
+
+  <script src="commands.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
